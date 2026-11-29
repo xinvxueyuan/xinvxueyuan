@@ -176,9 +176,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-11-28 23:28:00 UTC
 - **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · pushed 2026-11-28 07:06:03 UTC
 - **[nonebot-plugin-image-guard](https://github.com/xinvxueyuan/nonebot-plugin-image-guard)** — NoneBot2 插件（qbot 子模块）· 群图片/表情包守卫：按 sha256+多帧dHash+像素相似度+比例体积综合匹配，命中自动撤回；超管引用消息增删规则 · pushed 2026-11-28 06:58:04 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-11-28 01:15:18 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance

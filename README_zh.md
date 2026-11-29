@@ -173,9 +173,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-11-28 23:28:00 UTC
 - **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · 推送于 2026-11-28 07:06:03 UTC
 - **[nonebot-plugin-image-guard](https://github.com/xinvxueyuan/nonebot-plugin-image-guard)** — NoneBot2 插件（qbot 子模块）· 群图片/表情包守卫：按 sha256+多帧dHash+像素相似度+比例体积综合匹配，命中自动撤回；超管引用消息增删规则 · 推送于 2026-11-28 06:58:04 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-11-28 01:15:18 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
