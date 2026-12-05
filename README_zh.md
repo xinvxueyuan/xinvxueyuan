@@ -173,7 +173,7 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-03 19:23:21 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-05 09:01:22 UTC
 - **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-01 21:02:28 UTC
 - **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.2.0 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-01 17:42:56 UTC
 <!-- AUTO:NOW:END -->
@@ -183,9 +183,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
-- [lingchu-bot #130](https://github.com/xinvxueyuan/lingchu-bot/pull/130) — ⬆️ build(deps): Bump the npm-minor group across 1 directory with 29 updates · 2026-11-23
-- [lingchu-bot #128](https://github.com/xinvxueyuan/lingchu-bot/pull/128) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 79.0.0 to 80.0.0 · 2026-11-23
-- [lingchu-bot #129](https://github.com/xinvxueyuan/lingchu-bot/pull/129) — ⬆️ build(deps): Bump @testing-library/jest-dom from 7.0.1 to 8.0.0 · 2026-11-23
+- [lingchu-bot #132](https://github.com/xinvxueyuan/lingchu-bot/pull/132) — ⬆️ build(deps): Bump glob from 14.0.4 to 15.0.0 · 2026-12-05
+- [lingchu-bot #133](https://github.com/xinvxueyuan/lingchu-bot/pull/133) — ⬆️ build(deps): Bump tar from 7.5.22 to 7.5.24 · 2026-12-05
+- [lingchu-bot #131](https://github.com/xinvxueyuan/lingchu-bot/pull/131) — ⬆️ build(deps): Bump the npm-minor group with 17 updates · 2026-12-05
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系
