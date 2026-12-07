@@ -176,9 +176,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-07 03:54:08 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-07 03:02:26 UTC
 - **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-06 11:03:41 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-05 23:55:09 UTC
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-01 21:02:28 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -186,9 +186,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
+- [lingchu-bot #134](https://github.com/xinvxueyuan/lingchu-bot/pull/134) — ⬆️ build(deps): Bump softprops/action-gh-release from 3.0.4 to 3.0.5 in the github-actions group · 2026-12-07
+- [lingchu-bot #135](https://github.com/xinvxueyuan/lingchu-bot/pull/135) — ⬆️ build(deps): Bump the npm-minor group with 14 updates · 2026-12-07
 - [lingchu-bot #132](https://github.com/xinvxueyuan/lingchu-bot/pull/132) — ⬆️ build(deps): Bump glob from 14.0.4 to 15.0.0 · 2026-12-05
-- [lingchu-bot #133](https://github.com/xinvxueyuan/lingchu-bot/pull/133) — ⬆️ build(deps): Bump tar from 7.5.22 to 7.5.24 · 2026-12-05
-- [lingchu-bot #131](https://github.com/xinvxueyuan/lingchu-bot/pull/131) — ⬆️ build(deps): Bump the npm-minor group with 17 updates · 2026-12-05
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact

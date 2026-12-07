@@ -173,9 +173,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-07 03:54:08 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-07 03:02:26 UTC
 - **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · 推送于 2026-12-06 11:03:41 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-05 23:55:09 UTC
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-01 21:02:28 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
@@ -183,9 +183,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
+- [lingchu-bot #134](https://github.com/xinvxueyuan/lingchu-bot/pull/134) — ⬆️ build(deps): Bump softprops/action-gh-release from 3.0.4 to 3.0.5 in the github-actions group · 2026-12-07
+- [lingchu-bot #135](https://github.com/xinvxueyuan/lingchu-bot/pull/135) — ⬆️ build(deps): Bump the npm-minor group with 14 updates · 2026-12-07
 - [lingchu-bot #132](https://github.com/xinvxueyuan/lingchu-bot/pull/132) — ⬆️ build(deps): Bump glob from 14.0.4 to 15.0.0 · 2026-12-05
-- [lingchu-bot #133](https://github.com/xinvxueyuan/lingchu-bot/pull/133) — ⬆️ build(deps): Bump tar from 7.5.22 to 7.5.24 · 2026-12-05
-- [lingchu-bot #131](https://github.com/xinvxueyuan/lingchu-bot/pull/131) — ⬆️ build(deps): Bump the npm-minor group with 17 updates · 2026-12-05
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系
