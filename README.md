@@ -40,7 +40,7 @@ Tools that plug AI agents into real systems — image generation, GitHub API, an
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/NovelAI-Image-MCP"><b>NovelAI-Image-MCP</b></a><br>
-<sub>MCP · Python · ★ 14 · v0.8.0</sub><br><br>
+<sub>MCP · CLI · Python · ★ 14 · v0.9.0</sub><br><br>
 MCP server for integrating NovelAI Image generation into AI agents.
 </td>
 <td width="50%" valign="top">
@@ -57,7 +57,7 @@ Cordis / DeepSeek Harness plugin — normalized GitHub API tools for AI agents (
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/json-safe-skill"><b>json-safe-skill</b></a><br>
-<sub>Agent Skill</sub><br><br>
+<sub>Agent Skill · Archived</sub><br><br>
 Agent Skill: safe hand-authored JSON for Node REPL / run_code / JSON-RPC — stop parse errors, validate before you send
 </td>
 </tr>
@@ -96,21 +96,13 @@ Plugin-based NoneBot2 QQ group management bot for administration, command proces
 ## CLI Tools
 
 <!-- AUTO:CARDS:cli-tools:START -->
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/xinvxueyuan/winux"><b>winux</b></a><br>
-<sub>CLI · Rust</sub><br><br>
-A Rust-powered Linux-like CLI workflow manager for Windows.
-</td>
-<td width="50%"></td>
-</tr>
-</table>
+No public repositories in this group.
 <!-- AUTO:CARDS:cli-tools:END -->
 
 ## More Public Projects
 
 <!-- AUTO:CATALOG:START -->
+- [awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra) — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
 - [cordis-plugin-loop](https://github.com/xinvxueyuan/cordis-plugin-loop) — DSH /loop: run a task now, then keep running it on a fixed cadence or a self-paced one
@@ -145,12 +137,12 @@ A Rust-powered Linux-like CLI workflow manager for Windows.
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **65**
+- Public repositories: **51**
 - Non-fork repositories: **32**
 - Stars (non-fork): **20**
 - Forks received (non-fork): **2**
 - Followers: **8**
-- Primary languages by non-fork repository count: Python (17), TypeScript (7), JavaScript (2), Rust (2), MDX (1), Shell (1)
+- Primary languages by non-fork repository count: Python (17), TypeScript (7), JavaScript (3), MDX (1), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
 
@@ -176,9 +168,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-07 03:54:08 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-07 03:02:26 UTC
-- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-06 11:03:41 UTC
+- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.0 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-08 13:46:42 UTC
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-08 09:39:24 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-08 06:00:30 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance

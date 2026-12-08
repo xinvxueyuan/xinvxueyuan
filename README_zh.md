@@ -37,7 +37,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/NovelAI-Image-MCP"><b>NovelAI-Image-MCP</b></a><br>
-<sub>MCP · Python · ★ 14 · v0.8.0</sub><br><br>
+<sub>MCP · CLI · Python · ★ 14 · v0.9.0</sub><br><br>
 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。
 </td>
 <td width="50%" valign="top">
@@ -54,7 +54,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/json-safe-skill"><b>json-safe-skill</b></a><br>
-<sub>Agent Skill</sub><br><br>
+<sub>Agent Skill · 已归档</sub><br><br>
 面向 Node REPL / run_code / JSON-RPC 的安全手写 JSON 技能 —— 发送前先校验。
 </td>
 </tr>
@@ -93,21 +93,13 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 ## 命令行工具
 
 <!-- AUTO:CARDS:cli-tools:START -->
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/xinvxueyuan/winux"><b>winux</b></a><br>
-<sub>CLI · Rust</sub><br><br>
-Rust 打造的 Windows 类 Linux CLI 工作流管理器。
-</td>
-<td width="50%"></td>
-</tr>
-</table>
+此分组暂无公开仓库。
 <!-- AUTO:CARDS:cli-tools:END -->
 
 ## 更多公开项目
 
 <!-- AUTO:CATALOG:START -->
+- [awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra) — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
 - [cordis-plugin-loop](https://github.com/xinvxueyuan/cordis-plugin-loop) — DSH /loop: run a task now, then keep running it on a fixed cadence or a self-paced one
@@ -142,12 +134,12 @@ Rust 打造的 Windows 类 Linux CLI 工作流管理器。
 ## 数据
 
 <!-- AUTO:STATS:START -->
-- 公开仓库: **65**
+- 公开仓库: **51**
 - 非 Fork 仓库: **32**
 - 获星数（非 Fork）: **20**
 - 被 Fork 数（非 Fork）: **2**
 - 关注者: **8**
-- 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (7), JavaScript (2), Rust (2), MDX (1), Shell (1)
+- 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (7), JavaScript (3), MDX (1), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
 <!-- AUTO:STATS:END -->
 
@@ -173,9 +165,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.8.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-07 03:54:08 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-07 03:02:26 UTC
-- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · 推送于 2026-12-06 11:03:41 UTC
+- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.0 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-08 13:46:42 UTC
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-08 09:39:24 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-08 06:00:30 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
