@@ -139,7 +139,7 @@ No public repositories in this group.
 <!-- AUTO:STATS:START -->
 - Public repositories: **51**
 - Non-fork repositories: **32**
-- Stars (non-fork): **22**
+- Stars (non-fork): **23**
 - Forks received (non-fork): **2**
 - Followers: **8**
 - Primary languages by non-fork repository count: Python (17), TypeScript (7), JavaScript (3), MDX (1), Rust (1), Shell (1)
@@ -168,9 +168,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.3 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-09 16:11:54 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-09 03:26:22 UTC
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-08 09:39:24 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-10 16:53:01 UTC
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-10 16:51:37 UTC
+- **[pi-llbot-bridge](https://github.com/xinvxueyuan/pi-llbot-bridge)** — Bridge a locally hosted LLBot (OneBot 11, reverse WebSocket) into a running Pi session · pushed 2026-12-10 13:31:36 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance

@@ -136,7 +136,7 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 <!-- AUTO:STATS:START -->
 - 公开仓库: **51**
 - 非 Fork 仓库: **32**
-- 获星数（非 Fork）: **22**
+- 获星数（非 Fork）: **23**
 - 被 Fork 数（非 Fork）: **2**
 - 关注者: **8**
 - 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (7), JavaScript (3), MDX (1), Rust (1), Shell (1)
@@ -165,9 +165,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.3 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-09 16:11:54 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-09 03:26:22 UTC
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-08 09:39:24 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-10 16:53:01 UTC
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-10 16:51:37 UTC
+- **[pi-llbot-bridge](https://github.com/xinvxueyuan/pi-llbot-bridge)** — Bridge a locally hosted LLBot (OneBot 11, reverse WebSocket) into a running Pi session · 推送于 2026-12-10 13:31:36 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
