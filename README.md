@@ -40,7 +40,7 @@ Tools that plug AI agents into real systems — image generation, GitHub API, an
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/NovelAI-Image-MCP"><b>NovelAI-Image-MCP</b></a><br>
-<sub>MCP · CLI · Python · ★ 15 · v0.9.0</sub><br><br>
+<sub>MCP · CLI · Python · ★ 16 · v0.9.0</sub><br><br>
 MCP server for integrating NovelAI Image generation into AI agents.
 </td>
 <td width="50%" valign="top">
@@ -103,11 +103,11 @@ No public repositories in this group.
 
 <!-- AUTO:CATALOG:START -->
 - [awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra) — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】
+- [badge-3d](https://github.com/xinvxueyuan/badge-3d) — A 360° rotatable 3D circular badge as a framework-free web component.
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
 - [cordis-plugin-loop](https://github.com/xinvxueyuan/cordis-plugin-loop) — DSH /loop: run a task now, then keep running it on a fixed cadence or a self-paced one
 - [cordis-plugin-secret](https://github.com/xinvxueyuan/cordis-plugin-secret) — Cordis / DeepSeek Harness plugin — the agent asks the human for a secret in an inline conversation card and only ever receives an opaque session-scoped DSH\_SECRET\_\* name, never the value
-- [docs](https://github.com/xinvxueyuan/docs)
 - [github-readme-stats](https://github.com/xinvxueyuan/github-readme-stats)
 - [hataraku](https://github.com/xinvxueyuan/hataraku)
 - [nonebot-plugin-auto-unmute-superuser](https://github.com/xinvxueyuan/nonebot-plugin-auto-unmute-superuser) — NoneBot2 插件（qbot 子模块）· 超级用户被群禁言时自动解禁（事件驱动 + 周期轮询兜底）
@@ -122,7 +122,6 @@ No public repositories in this group.
 - [nonebot-plugin-pixiv-novel](https://github.com/xinvxueyuan/nonebot-plugin-pixiv-novel) — NoneBot2 插件（qbot 子模块）· pixiv 小说订阅推送：按群订阅作者新作自动推送 + 拉取单篇全文
 - [nonebot-plugin-waifu](https://github.com/xinvxueyuan/nonebot-plugin-waifu) — NoneBot2 插件（qbot 子模块）· 从群内活跃成员里抽一位当「今日老婆」，支持换一只/确认/娶老婆/离婚/超管指婚
 - [NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK) — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++
-- [pi-llbot-bridge](https://github.com/xinvxueyuan/pi-llbot-bridge) — Bridge a locally hosted LLBot (OneBot 11, reverse WebSocket) into a running Pi session
 - [picx-images-hosting](https://github.com/xinvxueyuan/picx-images-hosting) — PicX images hosting repository
 - [qbot](https://github.com/xinvxueyuan/qbot) — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理）
 - [rebased-zh](https://github.com/xinvxueyuan/rebased-zh) — Rebased 简体中文语言包的自动化构建 (GitHub Actions)
@@ -137,12 +136,12 @@ No public repositories in this group.
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **51**
-- Non-fork repositories: **32**
-- Stars (non-fork): **23**
+- Public repositories: **50**
+- Non-fork repositories: **31**
+- Stars (non-fork): **26**
 - Forks received (non-fork): **2**
 - Followers: **8**
-- Primary languages by non-fork repository count: Python (17), TypeScript (7), JavaScript (3), MDX (1), Rust (1), Shell (1)
+- Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
 
@@ -168,9 +167,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-10 16:53:01 UTC
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-10 16:51:37 UTC
-- **[pi-llbot-bridge](https://github.com/xinvxueyuan/pi-llbot-bridge)** — Bridge a locally hosted LLBot (OneBot 11, reverse WebSocket) into a running Pi session · pushed 2026-12-10 13:31:36 UTC
+- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.1.1 — A 360° rotatable 3D circular badge as a framework-free web component. · pushed 2026-12-11 15:27:58 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-11 12:35:13 UTC
+- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-11 08:12:39 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -178,9 +177,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
-- [lingchu-bot #134](https://github.com/xinvxueyuan/lingchu-bot/pull/134) — ⬆️ build(deps): Bump softprops/action-gh-release from 3.0.4 to 3.0.5 in the github-actions group · 2026-12-07
-- [lingchu-bot #135](https://github.com/xinvxueyuan/lingchu-bot/pull/135) — ⬆️ build(deps): Bump the npm-minor group with 14 updates · 2026-12-07
-- [lingchu-bot #132](https://github.com/xinvxueyuan/lingchu-bot/pull/132) — ⬆️ build(deps): Bump glob from 14.0.4 to 15.0.0 · 2026-12-05
+- [lingchu-bot #138](https://github.com/xinvxueyuan/lingchu-bot/pull/138) — 🔒 fix(security): 升级 css-what 至 8.1.0 修复 Dependabot 告警 · 2026-12-11
+- [lingchu-bot #137](https://github.com/xinvxueyuan/lingchu-bot/pull/137) — 📝 docs(readme): 移除 FOSSA 卡片与徽章 · 2026-12-11
+- [lingchu-bot #136](https://github.com/xinvxueyuan/lingchu-bot/pull/136) — 🔒 fix(security): 修复 Dependabot 与 CodeQL 安全告警 · 2026-12-11
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact
