@@ -137,7 +137,7 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 - 非 Fork 仓库: **31**
 - 获星数（非 Fork）: **26**
 - 被 Fork 数（非 Fork）: **2**
-- 关注者: **8**
+- 关注者: **9**
 - 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
 <!-- AUTO:STATS:END -->
@@ -164,9 +164,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.1.1 — A 360° rotatable 3D circular badge as a framework-free web component. · 推送于 2026-12-11 15:27:58 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-11 12:35:13 UTC
-- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · 推送于 2026-12-11 08:12:39 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-12 16:56:35 UTC
+- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.2.0 — A 360° rotatable 3D circular badge as a framework-free web component. · 推送于 2026-12-12 09:21:14 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-12 09:15:17 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护

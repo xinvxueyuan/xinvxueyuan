@@ -140,7 +140,7 @@ No public repositories in this group.
 - Non-fork repositories: **31**
 - Stars (non-fork): **26**
 - Forks received (non-fork): **2**
-- Followers: **8**
+- Followers: **9**
 - Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
@@ -167,9 +167,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.1.1 — A 360° rotatable 3D circular badge as a framework-free web component. · pushed 2026-12-11 15:27:58 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-11 12:35:13 UTC
-- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-11 08:12:39 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-12 16:56:35 UTC
+- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.2.0 — A 360° rotatable 3D circular badge as a framework-free web component. · pushed 2026-12-12 09:21:14 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-12 09:15:17 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
