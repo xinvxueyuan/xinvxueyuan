@@ -164,9 +164,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-13 14:33:53 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-13 07:24:08 UTC
 - **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-12 16:56:35 UTC
-- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.2.0 — A 360° rotatable 3D circular badge as a framework-free web component. · 推送于 2026-12-12 09:21:14 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-12 09:15:17 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
