@@ -167,9 +167,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-13 14:33:53 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-13 07:24:08 UTC
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-12 16:56:35 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-14 18:59:06 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-14 07:28:55 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-13 22:03:47 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -177,9 +177,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
+- [lingchu-bot #139](https://github.com/xinvxueyuan/lingchu-bot/pull/139) — ⬆️ build(deps): bump git-auto-commit-action · 2026-12-14
+- [lingchu-bot #140](https://github.com/xinvxueyuan/lingchu-bot/pull/140) — ⬆️ build(deps): Bump the npm-minor group with 19 updates · 2026-12-14
 - [lingchu-bot #138](https://github.com/xinvxueyuan/lingchu-bot/pull/138) — 🔒 fix(security): 升级 css-what 至 8.1.0 修复 Dependabot 告警 · 2026-12-11
-- [lingchu-bot #137](https://github.com/xinvxueyuan/lingchu-bot/pull/137) — 📝 docs(readme): 移除 FOSSA 卡片与徽章 · 2026-12-11
-- [lingchu-bot #136](https://github.com/xinvxueyuan/lingchu-bot/pull/136) — 🔒 fix(security): 修复 Dependabot 与 CodeQL 安全告警 · 2026-12-11
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact

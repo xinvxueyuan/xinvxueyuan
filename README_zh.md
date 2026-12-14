@@ -164,9 +164,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-13 14:33:53 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-13 07:24:08 UTC
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-12 16:56:35 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-14 18:59:06 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-14 07:28:55 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-13 22:03:47 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
@@ -174,9 +174,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
+- [lingchu-bot #139](https://github.com/xinvxueyuan/lingchu-bot/pull/139) — ⬆️ build(deps): bump git-auto-commit-action · 2026-12-14
+- [lingchu-bot #140](https://github.com/xinvxueyuan/lingchu-bot/pull/140) — ⬆️ build(deps): Bump the npm-minor group with 19 updates · 2026-12-14
 - [lingchu-bot #138](https://github.com/xinvxueyuan/lingchu-bot/pull/138) — 🔒 fix(security): 升级 css-what 至 8.1.0 修复 Dependabot 告警 · 2026-12-11
-- [lingchu-bot #137](https://github.com/xinvxueyuan/lingchu-bot/pull/137) — 📝 docs(readme): 移除 FOSSA 卡片与徽章 · 2026-12-11
-- [lingchu-bot #136](https://github.com/xinvxueyuan/lingchu-bot/pull/136) — 🔒 fix(security): 修复 Dependabot 与 CodeQL 安全告警 · 2026-12-11
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系
