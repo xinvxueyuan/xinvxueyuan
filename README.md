@@ -167,8 +167,8 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-16 14:11:14 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-16 08:24:39 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-17 09:40:37 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-16 23:51:21 UTC
 - **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-16 04:54:48 UTC
 <!-- AUTO:NOW:END -->
 
