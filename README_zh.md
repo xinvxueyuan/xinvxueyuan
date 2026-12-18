@@ -37,7 +37,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/NovelAI-Image-MCP"><b>NovelAI-Image-MCP</b></a><br>
-<sub>MCP · CLI · Python · ★ 16 · v0.9.0</sub><br><br>
+<sub>MCP · CLI · Python · ★ 16 · v0.9.1</sub><br><br>
 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。
 </td>
 <td width="50%" valign="top">
@@ -164,9 +164,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-17 09:40:37 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-16 23:51:21 UTC
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.0 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-16 04:54:48 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-18 09:18:06 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-17 21:53:39 UTC
+- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-17 14:32:23 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
