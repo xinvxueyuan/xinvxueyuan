@@ -136,10 +136,10 @@ No public repositories in this group.
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **50**
+- Public repositories: **51**
 - Non-fork repositories: **31**
-- Stars (non-fork): **28**
-- Forks received (non-fork): **2**
+- Stars (non-fork): **29**
+- Forks received (non-fork): **3**
 - Followers: **9**
 - Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
@@ -167,9 +167,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-19 08:42:05 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-18 21:42:24 UTC
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-17 14:32:23 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-20 09:06:42 UTC
+- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-20 06:36:25 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-19 20:59:32 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
