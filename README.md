@@ -192,9 +192,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
+- **[github-api-skill](https://github.com/xinvxueyuan/github-api-skill)** — Agent Skill: authoritative GitHub API reference (REST + GraphQL + safety) — stop guessing endpoints · pushed 2026-12-21 11:34:37 UTC
 - **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-21 03:07:49 UTC
 - **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-20 23:50:34 UTC
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.1 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-20 22:07:47 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
