@@ -1,6 +1,14 @@
 > 🌐 **[English](https://github.com/xinvxueyuan/xinvxueyuan#readme) | [中文](README_zh.md)**
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c8bf5,100:0d1117&height=160&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
+</p>
+
 # 你好，我是 新v学员 · Xin Xue Yuan
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=4C8BF5&center=true&vCenter=true&width=600&lines=MCP+%E6%9C%8D%E5%8A%A1+%7C+Cordis+%E6%8F%92%E4%BB%B6+%7C+NoneBot2+%E6%8F%92%E4%BB%B6;Python+%C2%B7+TypeScript+%C2%B7+Rust+%C2%B7+Shell" alt="MCP 服务、Cordis 插件、NoneBot2 插件"/>
+</p>
 
 **Agent 工具链、机器人，以及一个自建博客。**
 
@@ -11,6 +19,7 @@
 <!-- AUTO:BLOG_BADGE:END -->
   <img src="https://img.shields.io/badge/Location-China-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="location"/>
   <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Debian-4c8bf5?style=for-the-badge&logo=windows&logoColor=white" alt="os"/>
+  <img src="https://api.visitorbadge.io/api/visitors?path=xinvxueyuan&label=Profile%20Views&labelColor=%234c8bf5&countColor=%234c8bf5" alt="profile views"/>
 </p>
 
 我是新v学员，一名开发者，在做让 AI Agent 真正接上外部服务的小工具，也把过程写在博客上。
@@ -148,6 +157,22 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 [![GitHub stats](https://readme-stats.hikarilink.org/api?username=xinvxueyuan&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4c8bf5&icon_color=4c8bf5&text_color=c9d1d9&ring_color=4c8bf5)](https://github.com/xinvxueyuan)
 [![Top Langs](https://readme-stats.hikarilink.org/api/top-langs/?username=xinvxueyuan&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=4c8bf5&icon_color=4c8bf5&text_color=c9d1d9&ring_color=4c8bf5)](https://github.com/xinvxueyuan)
 <!-- AUTO:STATS_IMAGES:END -->
+
+<p>
+  <a href="https://github.com/xinvxueyuan"><img src="https://streak-stats.demolab.com?user=xinvxueyuan&hide_border=true&background=0D1117&ring=4c8bf5&fire=4c8bf5&currStreakLabel=4c8bf5&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub 连续贡献"/></a>
+</p>
+
+<p>
+  <a href="https://github.com/xinvxueyuan"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xinvxueyuan&theme=github_dark" width="100%" alt="GitHub 档案概览"/></a>
+</p>
+
+<p>
+  <a href="https://github.com/xinvxueyuan"><img src="https://trophy.ryglcloud.net/?username=xinvxueyuan&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=5" width="100%" alt="GitHub 奖杯"/></a>
+</p>
+
+<p>
+  <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D 贡献图"/>
+</p>
 
 </div>
 
