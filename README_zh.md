@@ -133,7 +133,7 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 ## 数据
 
 <!-- AUTO:STATS:START -->
-- 公开仓库: **51**
+- 公开仓库: **52**
 - 非 Fork 仓库: **31**
 - 获星数（非 Fork）: **29**
 - 被 Fork 数（非 Fork）: **3**
@@ -164,9 +164,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-20 09:06:42 UTC
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · 推送于 2026-12-20 06:36:25 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-19 20:59:32 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-21 03:07:49 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-20 23:50:34 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.1 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-20 22:07:47 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
@@ -174,9 +174,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
-- [lingchu-bot #139](https://github.com/xinvxueyuan/lingchu-bot/pull/139) — ⬆️ build(deps): bump git-auto-commit-action · 2026-12-14
-- [lingchu-bot #140](https://github.com/xinvxueyuan/lingchu-bot/pull/140) — ⬆️ build(deps): Bump the npm-minor group with 19 updates · 2026-12-14
-- [lingchu-bot #138](https://github.com/xinvxueyuan/lingchu-bot/pull/138) — 🔒 fix(security): 升级 css-what 至 8.1.0 修复 Dependabot 告警 · 2026-12-11
+- [lingchu-bot #145](https://github.com/xinvxueyuan/lingchu-bot/pull/145) — 🔒 fix(security): 升级 semver 至 6.3.2 修复 Dependabot 告警 · 2026-12-21
+- [lingchu-bot #143](https://github.com/xinvxueyuan/lingchu-bot/pull/143) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 80.0.0 to 81.0.2 · 2026-12-21
+- [lingchu-bot #142](https://github.com/xinvxueyuan/lingchu-bot/pull/142) — ⬆️ build(deps): Bump the npm-minor group with 24 updates · 2026-12-21
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系

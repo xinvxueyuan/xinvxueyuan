@@ -136,7 +136,7 @@ No public repositories in this group.
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **51**
+- Public repositories: **52**
 - Non-fork repositories: **31**
 - Stars (non-fork): **29**
 - Forks received (non-fork): **3**
@@ -167,9 +167,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-20 09:06:42 UTC
-- **[awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra)** — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】 · pushed 2026-12-20 06:36:25 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-19 20:59:32 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-21 03:07:49 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-20 23:50:34 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.1 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-20 22:07:47 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -177,9 +177,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
-- [lingchu-bot #139](https://github.com/xinvxueyuan/lingchu-bot/pull/139) — ⬆️ build(deps): bump git-auto-commit-action · 2026-12-14
-- [lingchu-bot #140](https://github.com/xinvxueyuan/lingchu-bot/pull/140) — ⬆️ build(deps): Bump the npm-minor group with 19 updates · 2026-12-14
-- [lingchu-bot #138](https://github.com/xinvxueyuan/lingchu-bot/pull/138) — 🔒 fix(security): 升级 css-what 至 8.1.0 修复 Dependabot 告警 · 2026-12-11
+- [lingchu-bot #145](https://github.com/xinvxueyuan/lingchu-bot/pull/145) — 🔒 fix(security): 升级 semver 至 6.3.2 修复 Dependabot 告警 · 2026-12-21
+- [lingchu-bot #143](https://github.com/xinvxueyuan/lingchu-bot/pull/143) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 80.0.0 to 81.0.2 · 2026-12-21
+- [lingchu-bot #142](https://github.com/xinvxueyuan/lingchu-bot/pull/142) — ⬆️ build(deps): Bump the npm-minor group with 24 updates · 2026-12-21
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact
