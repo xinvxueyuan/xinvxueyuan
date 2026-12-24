@@ -1,7 +1,11 @@
 > 🌐 **[English](https://github.com/xinvxueyuan/xinvxueyuan#readme) | [中文](README_zh.md)**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c8bf5,100:0d1117&height=160&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c8bf5,100:0d1117&height=160&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agent%20tooling%20%C2%B7%20bots%20%C2%B7%20remixes" width="100%" alt="Xin Xue Yuan · 新v学员"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/xinvxueyuan.png" width="110" alt="xinvxueyuan avatar"/>
 </p>
 
 # Hi, I'm Xin Xue Yuan · 新v学员
@@ -19,7 +23,7 @@
 <!-- AUTO:BLOG_BADGE:END -->
   <img src="https://img.shields.io/badge/Location-China-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="location"/>
   <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Debian-4c8bf5?style=for-the-badge&logo=windows&logoColor=white" alt="os"/>
-  <img src="https://api.visitorbadge.io/api/visitors?path=xinvxueyuan&label=Profile%20Views&labelColor=%234c8bf5&countColor=%234c8bf5" alt="profile views"/>
+  <a href="https://github.com/degen-era"><img src="https://img.shields.io/badge/degen--era-remixes%20%26%20ecosystem-fb7299?style=for-the-badge&logo=github&logoColor=white" alt="degen-era"/></a>
 </p>
 
 I'm a developer building small, practical tools that connect AI agents to real services, and writing
@@ -135,10 +139,20 @@ No public repositories in this group.
 - [rebased-zh](https://github.com/xinvxueyuan/rebased-zh) — Rebased 简体中文语言包的自动化构建 (GitHub Actions)
 <!-- AUTO:CATALOG:END -->
 
+## Remixes & Ecosystem
+
+Forks I keep using, patched to fit, plus the tooling around them — they live in [degen-era](https://github.com/degen-era). Upstream and license are always credited.
+
+<p align="center">
+  <a href="https://github.com/degen-era/awesome-bilibili-extra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=degen-era&repo=awesome-bilibili-extra&hide_border=true&bg_color=0D1117&title_color=fb7299&icon_color=00a1d6&text_color=c9d1d9" alt="awesome-bilibili-extra"/></a>
+</p>
+
+A curated list of Bilibili extensions, userscripts, clients and tools, checked regularly — browse it at [bilibili.devs.dev](https://bilibili.devs.dev).
+
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,typescript,go,java,c,cpp,react,vue,nextjs,svelte,spring,electron,mariadb,redis,postgres,mongodb,docker,kubernetes,gitlab" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,rust,go,react,vue,nextjs,docker,postgres,redis,linux" alt="tech stack" />
 </p>
 
 ## Stats
@@ -160,17 +174,8 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 [![Top Langs](https://readme-stats.hikarilink.org/api/top-langs/?username=xinvxueyuan&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=4c8bf5&icon_color=4c8bf5&text_color=c9d1d9&ring_color=4c8bf5)](https://github.com/xinvxueyuan)
 <!-- AUTO:STATS_IMAGES:END -->
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://streak-stats.demolab.com?user=xinvxueyuan&hide_border=true&background=0D1117&ring=4c8bf5&fire=4c8bf5&currStreakLabel=4c8bf5&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub streak"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xinvxueyuan&theme=github_dark" width="100%" alt="GitHub profile summary"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://trophy.ryglcloud.net/?username=xinvxueyuan&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=5" width="100%" alt="GitHub trophies"/></a>
-</p>
 
 <p>
   <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contributions"/>
@@ -217,5 +222,9 @@ Recently merged PRs among the 100 most recently updated closed PRs per configure
 ---
 
 <p align="center">
-  <i>Open to collaboration on agent tooling, MCP, and bots — let's build 🌱</i>
+  <i>Agent tooling, MCP, bots — issues and PRs welcome.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4c8bf5&height=90&section=footer" width="100%" alt=""/>
 </p>
