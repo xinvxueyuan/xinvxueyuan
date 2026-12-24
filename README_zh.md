@@ -108,7 +108,6 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 ## 更多公开项目
 
 <!-- AUTO:CATALOG:START -->
-- [awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra) — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】
 - [badge-3d](https://github.com/xinvxueyuan/badge-3d) — A 360° rotatable 3D circular badge as a framework-free web component.
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
@@ -142,12 +141,12 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 ## 数据
 
 <!-- AUTO:STATS:START -->
-- 公开仓库: **52**
-- 非 Fork 仓库: **31**
-- 获星数（非 Fork）: **29**
+- 公开仓库: **51**
+- 非 Fork 仓库: **30**
+- 获星数（非 Fork）: **28**
 - 被 Fork 数（非 Fork）: **3**
 - 关注者: **9**
-- 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
+- 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (6), JavaScript (3), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
 <!-- AUTO:STATS:END -->
 
@@ -189,8 +188,8 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-23 22:41:04 UTC
 - **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · 推送于 2026-12-23 09:18:52 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-22 22:50:29 UTC
 - **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-22 08:25:08 UTC
 <!-- AUTO:NOW:END -->
 

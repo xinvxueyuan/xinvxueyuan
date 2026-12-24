@@ -111,7 +111,6 @@ No public repositories in this group.
 ## More Public Projects
 
 <!-- AUTO:CATALOG:START -->
-- [awesome-bilibili-extra](https://github.com/xinvxueyuan/awesome-bilibili-extra) — 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】
 - [badge-3d](https://github.com/xinvxueyuan/badge-3d) — A 360° rotatable 3D circular badge as a framework-free web component.
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
@@ -145,12 +144,12 @@ No public repositories in this group.
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **52**
-- Non-fork repositories: **31**
-- Stars (non-fork): **29**
+- Public repositories: **51**
+- Non-fork repositories: **30**
+- Stars (non-fork): **28**
 - Forks received (non-fork): **3**
 - Followers: **9**
-- Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (4), Rust (1), Shell (1)
+- Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (3), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
 
@@ -192,8 +191,8 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-23 22:41:04 UTC
 - **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-23 09:18:52 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-22 22:50:29 UTC
 - **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-22 08:25:08 UTC
 <!-- AUTO:NOW:END -->
 
