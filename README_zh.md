@@ -157,8 +157,8 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 <!-- AUTO:STATS:START -->
 - 公开仓库: **51**
 - 非 Fork 仓库: **30**
-- 获星数（非 Fork）: **28**
-- 被 Fork 数（非 Fork）: **3**
+- 获星数（非 Fork）: **29**
+- 被 Fork 数（非 Fork）: **4**
 - 关注者: **9**
 - 按非 Fork 仓库数量统计的主要语言：Python (17), TypeScript (6), JavaScript (3), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_

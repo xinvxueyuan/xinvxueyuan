@@ -160,8 +160,8 @@ A curated list of Bilibili extensions, userscripts, clients and tools, checked r
 <!-- AUTO:STATS:START -->
 - Public repositories: **51**
 - Non-fork repositories: **30**
-- Stars (non-fork): **28**
-- Forks received (non-fork): **3**
+- Stars (non-fork): **29**
+- Forks received (non-fork): **4**
 - Followers: **9**
 - Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (3), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
