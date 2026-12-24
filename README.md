@@ -1,7 +1,7 @@
 > 🌐 **[English](https://github.com/xinvxueyuan/xinvxueyuan#readme) | [中文](README_zh.md)**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c8bf5,100:0d1117&height=160&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
 </p>
 
 # Hi, I'm Xin Xue Yuan · 新v学员
@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=4C8BF5&center=true&vCenter=true&width=600&lines=MCP+servers+%7C+Cordis+plugins+%7C+NoneBot2+bots;Python+%C2%B7+TypeScript+%C2%B7+Rust+%C2%B7+Shell" alt="MCP servers, Cordis plugins, NoneBot2 bots"/>
 </p>
 
-**Agent tooling, bots, and a self-hosted blog.**
+**Small tools for agents and QQ groups. Plus a blog, and a corner for remixed software.**
 
 <p align="center">
   <a href="https://github.com/xinvxueyuan"><img src="https://img.shields.io/badge/GitHub-xinvxueyuan-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: xinvxueyuan"/></a>
@@ -19,17 +19,16 @@
 <!-- AUTO:BLOG_BADGE:END -->
   <img src="https://img.shields.io/badge/Location-China-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="location"/>
   <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Debian-4c8bf5?style=for-the-badge&logo=windows&logoColor=white" alt="os"/>
-  <img src="https://api.visitorbadge.io/api/visitors?path=xinvxueyuan&label=Profile%20Views&labelColor=%234c8bf5&countColor=%234c8bf5" alt="profile views"/>
 </p>
 
-I'm a developer building small, practical tools that connect AI agents to real services, and writing
-about the work on my blog.
+Mostly I build small things that get used: MCP servers, agent skills, NoneBot2 plugins running in real QQ groups. The longer write-ups go on the blog.
 
 - **MCP servers** — NovelAI-Image-MCP brings NovelAI image generation to MCP clients.
 - **Agent skills** — github-api-skill and json-safe-skill give an agent the GitHub API reference and JSON validation rules it needs.
 - **Cordis plugins** for DeepSeek Harness — GitHub tools, the Local Dream image backend, `/loop`, and secret handling.
 - **NoneBot2 / OneBot 11 bots** — join verification, health alerting, and group administration in real QQ groups.
 - **A self-hosted blog** — notes and long-form posts about the same work.
+- **[degen-era](https://github.com/degen-era)** — where my remixed software and its surrounding ecosystem live, including [awesome-bilibili-extra](https://bilibili.devs.dev), a curated list of Bilibili tools.
 
 ---
 
@@ -40,9 +39,9 @@ about the work on my blog.
      domain change is a configuration edit rather than a README edit. Everything
      outside the markers is hand-written and never overwritten. -->
 
-## Agent Tooling
+## Agent tooling
 
-Tools that plug AI agents into real systems — image generation, GitHub API, and safe execution.
+Plugging agents into real systems: image generation, the GitHub API, safe execution.
 
 <!-- AUTO:CARDS:agent-tooling:START -->
 <table>
@@ -73,9 +72,9 @@ Agent Skill: safe hand-authored JSON for Node REPL / run_code / JSON-RPC — sto
 </table>
 <!-- AUTO:CARDS:agent-tooling:END -->
 
-## Bot Ecosystem
+## Bots
 
-NoneBot2 / OneBot plugins that run in production QQ groups every day.
+NoneBot2 / OneBot plugins, running in real QQ groups every day.
 
 <!-- AUTO:CARDS:bot-ecosystem:START -->
 <table>
@@ -102,13 +101,13 @@ Plugin-based NoneBot2 QQ group management bot for administration, command proces
 </table>
 <!-- AUTO:CARDS:bot-ecosystem:END -->
 
-## CLI Tools
+## CLI tools
 
 <!-- AUTO:CARDS:cli-tools:START -->
 No public repositories in this group.
 <!-- AUTO:CARDS:cli-tools:END -->
 
-## More Public Projects
+## Everything else
 
 <!-- AUTO:CATALOG:START -->
 - [badge-3d](https://github.com/xinvxueyuan/badge-3d) — A 360° rotatable 3D circular badge as a framework-free web component.
@@ -135,10 +134,20 @@ No public repositories in this group.
 - [rebased-zh](https://github.com/xinvxueyuan/rebased-zh) — Rebased 简体中文语言包的自动化构建 (GitHub Actions)
 <!-- AUTO:CATALOG:END -->
 
+## Remixed software
+
+[degen-era](https://github.com/degen-era) is where the forks and remixes go. The current one:
+
+<p align="center">
+  <a href="https://github.com/degen-era/awesome-bilibili-extra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=degen-era&repo=awesome-bilibili-extra&hide_border=true&bg_color=0D1117&title_color=fb7299&icon_color=00a1d6&text_color=c9d1d9" alt="awesome-bilibili-extra"/></a>
+</p>
+
+Live list: [bilibili.devs.dev](https://bilibili.devs.dev)
+
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,typescript,go,java,c,cpp,react,vue,nextjs,svelte,spring,electron,mariadb,redis,postgres,mongodb,docker,kubernetes,gitlab" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,rust,nextjs,docker,linux,windows,git,githubactions" alt="tech stack" />
 </p>
 
 ## Stats
@@ -160,17 +169,8 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 [![Top Langs](https://readme-stats.hikarilink.org/api/top-langs/?username=xinvxueyuan&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=4c8bf5&icon_color=4c8bf5&text_color=c9d1d9&ring_color=4c8bf5)](https://github.com/xinvxueyuan)
 <!-- AUTO:STATS_IMAGES:END -->
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://streak-stats.demolab.com?user=xinvxueyuan&hide_border=true&background=0D1117&ring=4c8bf5&fire=4c8bf5&currStreakLabel=4c8bf5&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub streak"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xinvxueyuan&theme=github_dark" width="100%" alt="GitHub profile summary"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://trophy.ryglcloud.net/?username=xinvxueyuan&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=5" width="100%" alt="GitHub trophies"/></a>
-</p>
 
 <p>
   <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contributions"/>
@@ -178,7 +178,7 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 
 </div>
 
-## Latest Posts
+## Latest blog posts
 
 <!-- AUTO:POSTS:START -->
 - [Windows 上纯 Agent Vibe Coding：先把 Git 的 autocrlf 设为 input](https://blog.hikarilink.org/blog/40) — 2026-10-23
@@ -196,7 +196,7 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 - **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-22 08:25:08 UTC
 <!-- AUTO:NOW:END -->
 
-## Recent Maintenance
+## Recent maintenance
 
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
@@ -217,5 +217,9 @@ Recently merged PRs among the 100 most recently updated closed PRs per configure
 ---
 
 <p align="center">
-  <i>Open to collaboration on agent tooling, MCP, and bots — let's build 🌱</i>
+  <i>Agent tooling, MCP, bots — if you're building something similar, say hi.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb7299,45:4c8bf5,100:0d1117&height=110&section=footer" width="100%" alt=""/>
 </p>

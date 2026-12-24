@@ -1,7 +1,7 @@
 > 🌐 **[English](https://github.com/xinvxueyuan/xinvxueyuan#readme) | [中文](README_zh.md)**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c8bf5,100:0d1117&height=160&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:4c8bf5,100:fb7299&height=180&section=header&text=Xin%20Xue%20Yuan%20%C2%B7%20%E6%96%B0v%E5%AD%A6%E5%91%98&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Xin Xue Yuan · 新v学员"/>
 </p>
 
 # 你好，我是 新v学员 · Xin Xue Yuan
@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=4C8BF5&center=true&vCenter=true&width=600&lines=MCP+%E6%9C%8D%E5%8A%A1+%7C+Cordis+%E6%8F%92%E4%BB%B6+%7C+NoneBot2+%E6%8F%92%E4%BB%B6;Python+%C2%B7+TypeScript+%C2%B7+Rust+%C2%B7+Shell" alt="MCP 服务、Cordis 插件、NoneBot2 插件"/>
 </p>
 
-**Agent 工具链、机器人，以及一个自建博客。**
+**给 Agent 和 QQ 群做小工具，外加一个博客，和一个放二改软件的地方。**
 
 <p align="center">
   <a href="https://github.com/xinvxueyuan"><img src="https://img.shields.io/badge/GitHub-xinvxueyuan-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: xinvxueyuan"/></a>
@@ -19,16 +19,16 @@
 <!-- AUTO:BLOG_BADGE:END -->
   <img src="https://img.shields.io/badge/Location-China-4c8bf5?style=for-the-badge&logo=github&logoColor=white" alt="location"/>
   <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Debian-4c8bf5?style=for-the-badge&logo=windows&logoColor=white" alt="os"/>
-  <img src="https://api.visitorbadge.io/api/visitors?path=xinvxueyuan&label=Profile%20Views&labelColor=%234c8bf5&countColor=%234c8bf5" alt="profile views"/>
 </p>
 
-我是新v学员，一名开发者，在做让 AI Agent 真正接上外部服务的小工具，也把过程写在博客上。
+平时做的多是真有人用的小东西：MCP 服务、Agent Skill、跑在真实 QQ 群里的 NoneBot2 插件。长一点的记录写在博客上。
 
 - **MCP 服务** — NovelAI-Image-MCP 让 MCP 客户端可以调用 NovelAI 图像生成。
 - **Agent Skill** — github-api-skill 与 json-safe-skill：把 GitHub API 参考和 JSON 校验规则交给 Agent。
 - **Cordis 插件**（DeepSeek Harness）— GitHub 工具、Local Dream 图像后端、`/loop` 与密钥处理。
 - **NoneBot2 / OneBot 11 插件** — 入群验证、状态告警、群管理，跑在真实的 QQ 群里。
 - **自建博客** — 记录同一批工作的技术笔记与长文。
+- **[degen-era](https://github.com/degen-era)** — 二改软件和周边生态放这里，包括 B 站工具清单 [awesome-bilibili-extra](https://bilibili.devs.dev)。
 
 ---
 
@@ -132,10 +132,20 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 - [rebased-zh](https://github.com/xinvxueyuan/rebased-zh) — Rebased 简体中文语言包的自动化构建 (GitHub Actions)
 <!-- AUTO:CATALOG:END -->
 
+## 二改的软件
+
+[degen-era](https://github.com/degen-era) 是放二改和周边项目的地方。目前这个：
+
+<p align="center">
+  <a href="https://github.com/degen-era/awesome-bilibili-extra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=degen-era&repo=awesome-bilibili-extra&hide_border=true&bg_color=0D1117&title_color=fb7299&icon_color=00a1d6&text_color=c9d1d9" alt="awesome-bilibili-extra"/></a>
+</p>
+
+在线清单：[bilibili.devs.dev](https://bilibili.devs.dev)
+
 ## 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,typescript,go,java,c,cpp,react,vue,nextjs,svelte,spring,electron,mariadb,redis,postgres,mongodb,docker,kubernetes,gitlab" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,rust,nextjs,docker,linux,windows,git,githubactions" alt="tech stack" />
 </p>
 
 ## 数据
@@ -157,17 +167,8 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 [![Top Langs](https://readme-stats.hikarilink.org/api/top-langs/?username=xinvxueyuan&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=4c8bf5&icon_color=4c8bf5&text_color=c9d1d9&ring_color=4c8bf5)](https://github.com/xinvxueyuan)
 <!-- AUTO:STATS_IMAGES:END -->
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://streak-stats.demolab.com?user=xinvxueyuan&hide_border=true&background=0D1117&ring=4c8bf5&fire=4c8bf5&currStreakLabel=4c8bf5&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub 连续贡献"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xinvxueyuan&theme=github_dark" width="100%" alt="GitHub 档案概览"/></a>
-</p>
 
-<p>
-  <a href="https://github.com/xinvxueyuan"><img src="https://trophy.ryglcloud.net/?username=xinvxueyuan&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=5" width="100%" alt="GitHub 奖杯"/></a>
-</p>
 
 <p>
   <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D 贡献图"/>
@@ -214,5 +215,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ---
 
 <p align="center">
-  <i>欢迎在 Agent 工具、MCP 与机器人方向交流合作 —— let's build 🌱</i>
+  <i>Agent 工具、MCP、机器人——在做差不多的东西的话，来打个招呼。</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb7299,45:4c8bf5,100:0d1117&height=110&section=footer" width="100%" alt=""/>
 </p>
