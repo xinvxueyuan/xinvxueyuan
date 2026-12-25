@@ -117,11 +117,13 @@ No public repositories in this group.
 <!-- AUTO:CATALOG:START -->
 - [badge-3d](https://github.com/xinvxueyuan/badge-3d) — A 360° rotatable 3D circular badge as a framework-free web component.
 - [chat-demo](https://github.com/xinvxueyuan/chat-demo) — DeepSeek chat-demo (mirror of deepseek-ai/chat-demo) deployed on Vercel
+- [contributors-img](https://github.com/xinvxueyuan/contributors-img) — 生成 GitHub 贡献者头像墙 SVG 卡片的 Go 服务，跑在 Vercel 上，README 里贴一行 img 就能用。lacolaco/contributors-img 的精简 fork，只留图片接口。
 - [cordis-plugin-local-dream](https://github.com/xinvxueyuan/cordis-plugin-local-dream) — Cordis / DeepSeek Harness plugin — drive the Android Local Dream Stable Diffusion app over its HTTP backend (LAN-first, USB/adb fallback) with automatic device connection management
 - [cordis-plugin-loop](https://github.com/xinvxueyuan/cordis-plugin-loop) — DSH /loop: run a task now, then keep running it on a fixed cadence or a self-paced one
 - [cordis-plugin-secret](https://github.com/xinvxueyuan/cordis-plugin-secret) — Cordis / DeepSeek Harness plugin — the agent asks the human for a secret in an inline conversation card and only ever receives an opaque session-scoped DSH\_SECRET\_\* name, never the value
 - [github-readme-stats](https://github.com/xinvxueyuan/github-readme-stats)
 - [hataraku](https://github.com/xinvxueyuan/hataraku)
+- [iris-3d](https://github.com/xinvxueyuan/iris-3d) — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单
 - [nonebot-plugin-auto-unmute-superuser](https://github.com/xinvxueyuan/nonebot-plugin-auto-unmute-superuser) — NoneBot2 插件（qbot 子模块）· 超级用户被群禁言时自动解禁（事件驱动 + 周期轮询兜底）
 - [nonebot-plugin-checkin](https://github.com/xinvxueyuan/nonebot-plugin-checkin) — 群签到：每日签到攒积分，连续签到有加成，群内积分排行（htmlrender 出图，失败回退纯文本）
 - [nonebot-plugin-ciyuan-image](https://github.com/xinvxueyuan/nonebot-plugin-ciyuan-image) — NoneBot2 插件（qbot 子模块）· 栗次元（t.alcy.cc）随机图片，18 个分类，超过 3 张自动合并转发
@@ -158,12 +160,12 @@ A curated list of Bilibili extensions, userscripts, clients and tools, checked r
 ## Stats
 
 <!-- AUTO:STATS:START -->
-- Public repositories: **51**
-- Non-fork repositories: **30**
+- Public repositories: **52**
+- Non-fork repositories: **32**
 - Stars (non-fork): **29**
-- Forks received (non-fork): **4**
+- Forks received (non-fork): **3**
 - Followers: **9**
-- Primary languages by non-fork repository count: Python (17), TypeScript (6), JavaScript (3), Rust (1), Shell (1)
+- Primary languages by non-fork repository count: Python (18), TypeScript (6), JavaScript (3), Go (1), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
 
@@ -196,9 +198,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-23 22:41:04 UTC
-- **[rebased-zh](https://github.com/xinvxueyuan/rebased-zh)** — Rebased 简体中文语言包的自动化构建 (GitHub Actions) · pushed 2026-12-23 09:18:52 UTC
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-22 08:25:08 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-25 10:21:36 UTC
+- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-25 09:49:40 UTC
+- **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · pushed 2026-12-25 09:47:56 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -206,9 +208,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
+- [lingchu-bot #146](https://github.com/xinvxueyuan/lingchu-bot/pull/146) — ⬆️ build(deps): Bump hono from 4.13.17 to 4.13.28 · 2026-12-24
 - [lingchu-bot #145](https://github.com/xinvxueyuan/lingchu-bot/pull/145) — 🔒 fix(security): 升级 semver 至 6.3.2 修复 Dependabot 告警 · 2026-12-21
 - [lingchu-bot #143](https://github.com/xinvxueyuan/lingchu-bot/pull/143) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 80.0.0 to 81.0.2 · 2026-12-21
-- [lingchu-bot #142](https://github.com/xinvxueyuan/lingchu-bot/pull/142) — ⬆️ build(deps): Bump the npm-minor group with 24 updates · 2026-12-21
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact
