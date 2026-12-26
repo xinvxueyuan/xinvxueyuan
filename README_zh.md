@@ -160,7 +160,7 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 - 公开仓库: **52**
 - 非 Fork 仓库: **32**
 - 获星数（非 Fork）: **29**
-- 被 Fork 数（非 Fork）: **3**
+- 被 Fork 数（非 Fork）: **4**
 - 关注者: **9**
 - 按非 Fork 仓库数量统计的主要语言：Python (18), TypeScript (6), JavaScript (3), Go (1), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
@@ -195,9 +195,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-25 10:21:36 UTC
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · 推送于 2026-12-25 09:49:40 UTC
-- **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · 推送于 2026-12-25 09:47:56 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-25 22:35:41 UTC
+- **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · 推送于 2026-12-25 14:11:10 UTC
+- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-25 10:42:42 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
