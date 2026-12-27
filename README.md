@@ -198,7 +198,7 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-25 22:35:41 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-26 21:31:45 UTC
 - **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · pushed 2026-12-25 14:11:10 UTC
 - **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-25 10:42:42 UTC
 <!-- AUTO:NOW:END -->
