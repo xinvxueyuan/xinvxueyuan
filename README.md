@@ -164,7 +164,7 @@ A curated list of Bilibili extensions, userscripts, clients and tools, checked r
 - Non-fork repositories: **32**
 - Stars (non-fork): **29**
 - Forks received (non-fork): **4**
-- Followers: **9**
+- Followers: **8**
 - Primary languages by non-fork repository count: Python (18), TypeScript (6), JavaScript (3), Go (1), Rust (1), Shell (1)
 _Source: public GitHub API; excludes private data. Language counts are not code-byte percentages._
 <!-- AUTO:STATS:END -->
@@ -198,9 +198,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-26 21:31:45 UTC
-- **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · pushed 2026-12-25 14:11:10 UTC
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · pushed 2026-12-25 10:42:42 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-28 10:22:27 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.2 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-28 09:15:59 UTC
+- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.2.0 — A 360° rotatable 3D circular badge as a framework-free web component. · pushed 2026-12-28 01:21:58 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -208,9 +208,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
-- [lingchu-bot #146](https://github.com/xinvxueyuan/lingchu-bot/pull/146) — ⬆️ build(deps): Bump hono from 4.13.17 to 4.13.28 · 2026-12-24
-- [lingchu-bot #145](https://github.com/xinvxueyuan/lingchu-bot/pull/145) — 🔒 fix(security): 升级 semver 至 6.3.2 修复 Dependabot 告警 · 2026-12-21
-- [lingchu-bot #143](https://github.com/xinvxueyuan/lingchu-bot/pull/143) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 80.0.0 to 81.0.2 · 2026-12-21
+- [lingchu-bot #150](https://github.com/xinvxueyuan/lingchu-bot/pull/150) — 🔒️ fix(security): 升级 domutils 修复 Dependabot 告警 · 2026-12-28
+- [lingchu-bot #147](https://github.com/xinvxueyuan/lingchu-bot/pull/147) — ⬆️ build(deps): Update uv-build requirement from \<0.14,\>=0.11.8 to \>=0.11.8,\<0.15 · 2026-12-28
+- [lingchu-bot #149](https://github.com/xinvxueyuan/lingchu-bot/pull/149) — ⬆️ build(deps): Bump the npm-minor group with 15 updates · 2026-12-28
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact

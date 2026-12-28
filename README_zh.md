@@ -161,7 +161,7 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 - 非 Fork 仓库: **32**
 - 获星数（非 Fork）: **29**
 - 被 Fork 数（非 Fork）: **4**
-- 关注者: **9**
+- 关注者: **8**
 - 按非 Fork 仓库数量统计的主要语言：Python (18), TypeScript (6), JavaScript (3), Go (1), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
 <!-- AUTO:STATS:END -->
@@ -195,9 +195,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-26 21:31:45 UTC
-- **[iris-3d](https://github.com/xinvxueyuan/iris-3d)** · v6.0.0 — Iris \| SHA-256 · 通用与 MMD 角色资产、构建脚本和校验清单 · 推送于 2026-12-25 14:11:10 UTC
-- **[hataraku](https://github.com/xinvxueyuan/hataraku)** —  · 推送于 2026-12-25 10:42:42 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-28 10:22:27 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.2 — 将 NovelAI 图像生成接入 AI Agent 的 MCP 服务。 · 推送于 2026-12-28 09:15:59 UTC
+- **[badge-3d](https://github.com/xinvxueyuan/badge-3d)** · v0.2.0 — A 360° rotatable 3D circular badge as a framework-free web component. · 推送于 2026-12-28 01:21:58 UTC
 <!-- AUTO:NOW:END -->
 
 ## 最近维护
@@ -205,9 +205,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
-- [lingchu-bot #146](https://github.com/xinvxueyuan/lingchu-bot/pull/146) — ⬆️ build(deps): Bump hono from 4.13.17 to 4.13.28 · 2026-12-24
-- [lingchu-bot #145](https://github.com/xinvxueyuan/lingchu-bot/pull/145) — 🔒 fix(security): 升级 semver 至 6.3.2 修复 Dependabot 告警 · 2026-12-21
-- [lingchu-bot #143](https://github.com/xinvxueyuan/lingchu-bot/pull/143) — ⬆️ build(deps): Bump eslint-plugin-unicorn from 80.0.0 to 81.0.2 · 2026-12-21
+- [lingchu-bot #150](https://github.com/xinvxueyuan/lingchu-bot/pull/150) — 🔒️ fix(security): 升级 domutils 修复 Dependabot 告警 · 2026-12-28
+- [lingchu-bot #147](https://github.com/xinvxueyuan/lingchu-bot/pull/147) — ⬆️ build(deps): Update uv-build requirement from \<0.14,\>=0.11.8 to \>=0.11.8,\<0.15 · 2026-12-28
+- [lingchu-bot #149](https://github.com/xinvxueyuan/lingchu-bot/pull/149) — ⬆️ build(deps): Bump the npm-minor group with 15 updates · 2026-12-28
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系
