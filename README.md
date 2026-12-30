@@ -86,7 +86,7 @@ NoneBot2 / OneBot plugins that run in production QQ groups every day.
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/nonebot-plugin-fanqie-verify"><b>nonebot-plugin-fanqie-verify</b></a><br>
-<sub>NoneBot2 · OneBot 11 · Python · v0.4.0</sub><br><br>
+<sub>NoneBot2 · OneBot 11 · Python · v0.5.0</sub><br><br>
 Fanqie Novel reading-group join verification: new members submit a screenshot of their own book-review detail page, judged by a vision model (OCR optional). Auto-approve on pass, escalate to admins on fail — plus review deferral, missed-member backfill and quoted replies.
 </td>
 <td width="50%" valign="top">
@@ -198,9 +198,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[NovelAI-Image-SDK](https://github.com/xinvxueyuan/NovelAI-Image-SDK)** · v0.3.4 — Rust SDK for the NovelAI image-generation API with generated bindings for Python, TypeScript, Kotlin, Swift, Go, C#, and C++ · pushed 2026-12-29 08:25:07 UTC
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.1 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-29 01:36:01 UTC
-- **[github-api-skill](https://github.com/xinvxueyuan/github-api-skill)** — Agent Skill: authoritative GitHub API reference (REST + GraphQL + safety) — stop guessing endpoints · pushed 2026-12-28 12:51:54 UTC
+- **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · pushed 2026-12-30 05:35:13 UTC
+- **[nonebot-plugin-fanqie-verify](https://github.com/xinvxueyuan/nonebot-plugin-fanqie-verify)** · v0.5.0 — Fanqie Novel reading-group join verification: new members submit a screenshot of their own book-review detail page, judged by a vision model (OCR optional). Auto-approve on pass, escalate to admins on fail — plus review deferral, missed-member backfill and quoted replies. · pushed 2026-12-30 05:33:34 UTC
+- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.2 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-30 04:04:05 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
@@ -208,9 +208,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 <!-- AUTO:MAINTENANCE:START -->
 Recently merged PRs among the 100 most recently updated closed PRs per configured repository:
 
+- [lingchu-bot #151](https://github.com/xinvxueyuan/lingchu-bot/pull/151) — ⬆️ build(deps): Bump tar from 8.1.7 to 8.2.3 · 2026-12-30
 - [lingchu-bot #150](https://github.com/xinvxueyuan/lingchu-bot/pull/150) — 🔒️ fix(security): 升级 domutils 修复 Dependabot 告警 · 2026-12-28
 - [lingchu-bot #147](https://github.com/xinvxueyuan/lingchu-bot/pull/147) — ⬆️ build(deps): Update uv-build requirement from \<0.14,\>=0.11.8 to \>=0.11.8,\<0.15 · 2026-12-28
-- [lingchu-bot #149](https://github.com/xinvxueyuan/lingchu-bot/pull/149) — ⬆️ build(deps): Bump the npm-minor group with 15 updates · 2026-12-28
 <!-- AUTO:MAINTENANCE:END -->
 
 ## Contact
