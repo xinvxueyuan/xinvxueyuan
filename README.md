@@ -86,19 +86,19 @@ NoneBot2 / OneBot plugins that run in production QQ groups every day.
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/nonebot-plugin-fanqie-verify"><b>nonebot-plugin-fanqie-verify</b></a><br>
-<sub>NoneBot2 · OneBot 11 · Python · v0.5.0</sub><br><br>
+<sub>NoneBot2 · OneBot 11 · Python · v0.5.1</sub><br><br>
 Fanqie Novel reading-group join verification: new members submit a screenshot of their own book-review detail page, judged by a vision model (OCR optional). Auto-approve on pass, escalate to admins on fail — plus review deferral, missed-member backfill and quoted replies.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/nonebot-plugin-llbot-alert"><b>nonebot-plugin-llbot-alert</b></a><br>
-<sub>NoneBot2 · OneBot 11 · Python</sub><br><br>
+<sub>NoneBot2 · OneBot 11 · Python · v0.1.1</sub><br><br>
 LLBot health alerting: reads account status straight from OneBot heartbeat events (no polling) and detects service failure on disconnect or heartbeat silence — then emails alerts and recovery notices over SMTP.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/xinvxueyuan/lingchu-bot"><b>lingchu-bot</b></a><br>
-<sub>NoneBot2 · Python · ★ 3 · v0.10.1</sub><br><br>
+<sub>NoneBot2 · Python · ★ 3 · v0.10.2</sub><br><br>
 Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access.
 </td>
 <td width="50%"></td>
@@ -198,9 +198,9 @@ _Source: public GitHub API; excludes private data. Language counts are not code-
 ## Now
 
 <!-- AUTO:NOW:START -->
-- **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · pushed 2026-12-30 05:35:13 UTC
-- **[nonebot-plugin-fanqie-verify](https://github.com/xinvxueyuan/nonebot-plugin-fanqie-verify)** · v0.5.0 — Fanqie Novel reading-group join verification: new members submit a screenshot of their own book-review detail page, judged by a vision model (OCR optional). Auto-approve on pass, escalate to admins on fail — plus review deferral, missed-member backfill and quoted replies. · pushed 2026-12-30 05:33:34 UTC
-- **[NovelAI-Image-MCP](https://github.com/xinvxueyuan/NovelAI-Image-MCP)** · v0.9.2 — MCP server for integrating NovelAI Image generation into AI agents. · pushed 2026-12-30 04:04:05 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.2 — Plugin-based NoneBot2 QQ group management bot for administration, command processing, configuration, storage and async data access. · pushed 2026-12-30 23:24:05 UTC
+- **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · pushed 2026-12-30 13:36:06 UTC
+- **[nonebot-plugin-merge-forward](https://github.com/xinvxueyuan/nonebot-plugin-merge-forward)** · v0.1.1 — NoneBot2 插件（qbot 子模块）· 合并群消息转发工具库（抽取自 zhenxun\_bot），提供 OneBot V11 合并转发 node 构造与发送 API，供其他插件 import 调用 · pushed 2026-12-30 13:25:55 UTC
 <!-- AUTO:NOW:END -->
 
 ## Recent Maintenance
