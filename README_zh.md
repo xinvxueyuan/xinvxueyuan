@@ -157,11 +157,11 @@ LLBot 状态告警插件：从 OneBot 心跳抽取账号状态检测账号异常
 ## 数据
 
 <!-- AUTO:STATS:START -->
-- 公开仓库: **52**
+- 公开仓库: **54**
 - 非 Fork 仓库: **32**
 - 获星数（非 Fork）: **29**
 - 被 Fork 数（非 Fork）: **4**
-- 关注者: **8**
+- 关注者: **9**
 - 按非 Fork 仓库数量统计的主要语言：Python (18), TypeScript (6), JavaScript (3), Go (1), Rust (1), Shell (1)
 _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不代表代码字节占比。_
 <!-- AUTO:STATS:END -->
@@ -195,7 +195,7 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 ## 近况
 
 <!-- AUTO:NOW:START -->
-- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.2 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-30 23:24:05 UTC
+- **[lingchu-bot](https://github.com/xinvxueyuan/lingchu-bot)** · v0.10.2 — 基于 NoneBot2 的插件化 QQ 群管理机器人，涵盖群管理、命令处理、配置、存储与异步数据访问。 · 推送于 2026-12-31 23:16:15 UTC
 - **[qbot](https://github.com/xinvxueyuan/qbot)** — QBot —— 原生 NoneBot2 宿主（12 个插件以 git 子模块管理） · 推送于 2026-12-30 13:36:06 UTC
 - **[nonebot-plugin-merge-forward](https://github.com/xinvxueyuan/nonebot-plugin-merge-forward)** · v0.1.1 — NoneBot2 插件（qbot 子模块）· 合并群消息转发工具库（抽取自 zhenxun\_bot），提供 OneBot V11 合并转发 node 构造与发送 API，供其他插件 import 调用 · 推送于 2026-12-30 13:25:55 UTC
 <!-- AUTO:NOW:END -->
@@ -205,9 +205,9 @@ _来源：GitHub 公开 API，不含私有数据；语言按仓库计数，不�
 <!-- AUTO:MAINTENANCE:START -->
 配置仓库最近更新的 100 条已关闭 PR 中，最近合并的记录：
 
+- [lingchu-bot #153](https://github.com/xinvxueyuan/lingchu-bot/pull/153) — ⬆️ build(deps): Bump glob from 15.0.0 to 15.0.20 · 2026-12-31
+- [lingchu-bot #152](https://github.com/xinvxueyuan/lingchu-bot/pull/152) — ⬆️ build(deps): Bump minimatch from 11.0.12 to 11.0.31 · 2026-12-31
 - [lingchu-bot #151](https://github.com/xinvxueyuan/lingchu-bot/pull/151) — ⬆️ build(deps): Bump tar from 8.1.7 to 8.2.3 · 2026-12-30
-- [lingchu-bot #150](https://github.com/xinvxueyuan/lingchu-bot/pull/150) — 🔒️ fix(security): 升级 domutils 修复 Dependabot 告警 · 2026-12-28
-- [lingchu-bot #147](https://github.com/xinvxueyuan/lingchu-bot/pull/147) — ⬆️ build(deps): Update uv-build requirement from \<0.14,\>=0.11.8 to \>=0.11.8,\<0.15 · 2026-12-28
 <!-- AUTO:MAINTENANCE:END -->
 
 ## 联系
